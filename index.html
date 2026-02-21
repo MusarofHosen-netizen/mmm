@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="GravityX - The ultimate modern, high-converting ecommerce store for anti-gravity inspired tech gadgets. Defy gravity, elevate your space.">
+    <title>GravityX | Futuristic Tech Gadgets</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Orbitron:wght@400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Gravity<span>X</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">হোম</a></li>
+                <li><a href="#shop">আমাদের পণ্য</a></li>
+                <li><a href="#about">আমাদের কথা</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="cart-btn" aria-label="Cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <div class="mobile-toggle" id="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="glitch-text" data-text="মহাকর্ষকে হার মানান।">মহাকর্ষকে হার মানান।</h1>
+            <h2 class="hero-subtitle">আপনার বাস্তবতাকে নতুন রূপ দিন।</h2>
+            <p>পরবর্তী প্রজন্মের অ্যান্টি-গ্র্যাভিটি টেক গ্যাজেটের অভিজ্ঞতা নিন। অসম্ভবকে আবিষ্কার করুন, আজই।</p>
+            <div class="hero-buttons">
+                <a href="#shop" class="btn btn-primary">শপ করুন</a>
+                <a href="#about" class="btn btn-secondary">ভিডিও দেখুন</a>
+            </div>
+        </div>
+        <div class="hero-image-container">
+            <div class="floating-element glow-orb orb-1"></div>
+            <div class="floating-element glow-orb orb-2"></div>
+            <!-- Using Unsplash as placeholder for futuristic gadget -->
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2070&auto=format&fit=crop"
+                alt="High-tech futuristic processor" class="hero-img floating-animation">
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="feature-card">
+            <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                </svg>
+            </div>
+            <h3>প্রিমিয়াম বিল্ড</h3>
+            <p>দীর্ঘস্থায়ী ব্যবহারের জন্য উন্নত অ্যারোস্পেস-গ্রেড ম্যাটেরিয়াল।</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                </svg>
+            </div>
+            <h3 class="highlight">ম্যাগনেটিক লেভিটেশন</h3>
+            <p>অত্যাধুনিক প্রযুক্তিতে হাওয়ায় ভাসমান গ্যাজেট।</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+            </div>
+            <h3>১ বছরের ওয়ারেন্টি</h3>
+            <p>যেকোনো সমস্যায় সম্পূর্ণ কভারেজ।</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="shop" id="shop">
+        <div class="section-header">
+            <h2>আমাদের <span class="text-glow">পণ্যসমূহ</span></h2>
+            <p>অ্যান্টি-গ্র্যাভিটি মাস্টারপিস।</p>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <!-- Product Cards will be injected by JavaScript -->
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-content">
+                <h2>আমাদের <span class="text-glow">গল্প</span></h2>
+                <p>আমাদের লক্ষ্য দৈনন্দিন বিলাসবহুল জিনিসগুলোর সাথে অত্যাধুনিক ফিজিক্সের মেলবন্ধন ঘটানো।</p>
+                <p>প্রতিটি পণ্যে ব্যবহৃত হয়েছে অ্যাডভান্সড ম্যাগনেটিক লেভিটেশন টেকনোলজি, যা আপনার ঘরকে দেবে সম্পূর্ণ
+                    ভিন্ন এক রূপ।</p>
+            </div>
+            <div class="about-image">
+                <div class="glow-box"></div>
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2070&auto=format&fit=crop"
+                    alt="GravityX Lab">
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h2>আপডেট <span class="text-glow">জানুন</span></h2>
+            <p>১ম অর্ডারে ১০% ছাড় পেতে সাবস্ক্রাইব করুন।</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="আপনার ইমেইল দিন" required class="input-field">
+                <button type="submit" class="btn btn-primary">যুক্ত হোন</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">Gravity<span>X</span></a>
+                <p>প্রিমিয়াম ও ইনোভেটিভ ডিজাইনের মাধ্যমে নিত্যদিনের সাধারণ গ্যাজেটগুলোকে বদলে দেওয়া।</p>
+            </div>
+            <div class="footer-links">
+                <h4>মেন্যু</h4>
+                <ul>
+                    <li><a href="#home">হোম</a></li>
+                    <li><a href="#shop">স্টোর</a></li>
+                    <li><a href="#about">আমাদের কথা</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>সাপোর্ট</h4>
+                <ul>
+                    <li><a href="#">প্রশ্নোত্তর</a></li>
+                    <li><a href="#">রিটার্ন ও ডেলিভারি</a></li>
+                    <li><a href="#">যোগাযোগ করুন</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 GravityX | আমার দোকান</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>আপনার কার্ট</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be dynamically injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="payment-methods">
+                <h4 style="margin-bottom: 5px; font-size: 0.8rem; color: #a0a5b5;">পেমেন্ট পার্টনার:</h4>
+                <div class="pay-logos" style="display: flex; gap: 10px; margin-bottom: 15px;">
+                    <img src="https://tbkash.com/assets/images/logo.png"
+                        style="height: 25px; filter: grayscale(1) brightness(2); background: #e2136e; padding: 2px 5px; border-radius: 4px;"
+                        alt="bKash">
+                    <img src="https://download.logo.wine/logo/Nagad/Nagad-Logo.wine.png"
+                        style="height: 25px; filter: grayscale(1) brightness(2); background: #f37321; padding: 2px 5px; border-radius: 4px; object-fit: cover;"
+                        alt="Nagad">
+                    <img src="https://png.pngtree.com/png-clipart/20210725/original/pngtree-rocket-design-logo-png-image_6565355.jpg"
+                        style="height: 25px; filter: grayscale(1) brightness(2); background: #8c1515; padding: 2px 5px; border-radius: 4px; object-fit: cover;"
+                        alt="Rocket">
+                </div>
+            </div>
+            <div class="cart-total">
+                <span>সর্বমোট:</span>
+                <span id="cartTotalPrice">৳০</span>
+            </div>
+            <button class="btn btn-primary checkout-btn">অর্ডার সম্পন্ন করুন</button>
+        </div>
+    </div>
+
+    <!-- Notification system -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
